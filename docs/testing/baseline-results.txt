@@ -1,0 +1,19 @@
+PASS: Invalid menu option and clean exit
+PASS: Four recognized mood responses
+PASS: Affirmation drawn from predefined list
+PASS: Habit counter reports 2/4
+PASS: Hydration totals and remaining values at 24, 40, 64, 80 oz
+REPRODUCED: Missing journal file raises FileNotFoundError
+PASS: Journal creates JSON file
+PASS: Journal retrieval in a new process
+REPRODUCED: Second journal replaces first
+REPRODUCED: Empty journal is saved
+REPRODUCED: Malformed JSON raises JSONDecodeError
+REPRODUCED: Missing journal key raises KeyError
+REPRODUCED: Nonnumeric water input raises ValueError
+REPRODUCED: Negative hydration input accepted
+REPRODUCED: Hydration resets between calls
+REPRODUCED: Uppercase mood bypasses tailored response
+REPRODUCED: Unexpected habit response silently treated as incomplete
+
+17 scenarios: 7 functional passes, 10 reproduced limitations, 0 not confirmed.

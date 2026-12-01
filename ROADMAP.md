@@ -1,174 +1,70 @@
-# 🌸 GlowTrack Roadmap
+# Embralen — Active Development Roadmap
 
-GlowTrack is a beginner-friendly Python wellness application that is growing alongside my Computer Science education. It is the first planned application within the **"SoulSpace"** wellness ecosystem.
+**Updated:** December 1, 2026  
+**Status:** Planning and transition; no new Embralen application implementation yet.  
+**Name:** Provisional, pending legal clearance.
 
-This roadmap documents both the software's evolution and the programming concepts learned throughout its development.
+This roadmap replaces the active GlowTrack development plan. The [original roadmap](docs/history/GLOWTRACK_ROADMAP.md) is preserved unchanged as historical evidence; its unimplemented OOP redesign, future releases and ecosystem plans are not completed milestones.
 
----
+## Completed baseline
 
-# 🚀 Current Release
+- [x] GlowTrack Python v0.1–v0.5: console wellness features and single-entry JSON persistence.
+- [x] Initial static HTML and Node.js exercise preserved in Git (`6ea23de`).
+- [x] Journal excluded from current Git tracking (`609d3f9`); historical test data remains.
+- [x] Application audit and reproducible characterization checks committed (`b1b5e2c`): 7 functional passes, 10 reproduced limitations, 0 not confirmed.
 
-**Current Version:** **v0.5 – Memory (Milestone 1)**
+See [PROJECT_AUDIT.md](docs/PROJECT_AUDIT.md) for the baseline, limitations and evidence.
 
-## Current Features
+## M0 — Transition and discovery (in progress)
 
-- 🌸 Mood Tracker
-- 💧 Water Tracker
-- 📚 Habit Tracker
-- ✨ Daily Affirmation Generator
-- 📝 Journal Entry
-- 💾 JSON Data Persistence
-- 📖 View Saved Journal
+- [ ] Modernize active documentation while preserving historical records.
+- [ ] Approve and implement the legacy folder transition without rewriting Git history.
+- [ ] Confirm legacy run and test instructions after any file moves; rerun checks.
+- [ ] Finalize the product charter, requirements, user stories and acceptance criteria.
+- [ ] Establish privacy, safety and accessibility requirements; map support and failure journeys.
+- [ ] Create wireframes and design system; validate accessible interaction patterns.
+- [ ] Record architecture, data storage and dependency decisions before scaffolding.
 
----
+Exit criteria: preserved legacy source and baseline tests, approved initial requirements and architecture, clear boundaries between current implementation and planned functionality.
 
-# 📦 Release History
+## M1 — Initial web experience (planned)
 
-## ✅ Version 0.1 – Foundation
+Build a small, accessible application shell and core self-care flows: mood check-in, affirmations, habits, hydration and journaling. Use fictional data during development and specify validation, persistence and deletion before accepting real sensitive records. Evaluate React as the frontend; framework choice is not final. No live data service is implied.
 
-- Initial console application
-- Main menu
-- Basic navigation
+Exit criteria: agreed core flows work with validated test inputs, navigation and keyboard access are tested, and known failures are documented.
 
----
+## M2 — Support and regulation toolkit (planned)
 
-## ✅ Version 0.2 – Core Wellness Features
+Develop persistent access to an “I Need Support” area, low-energy interaction options, gentle breathing, sensory grounding, prerecorded comfort audio, personal support planning and external crisis resources. Review content and emergency boundaries; provide useful offline options. Do not imply monitoring or guaranteed assistance.
 
-- Mood tracker
-- Habit tracker
-- Daily affirmation generator
-- Refactored into reusable functions
-- README documentation
-- Development log
-- GitHub version control
+Exit criteria: reviewed coping content, clear external-resource and emergency boundaries, accessible support journeys, tested offline/failure behavior where applicable.
 
----
+## M3 — Persistence and backend foundation (planned)
 
-## ✅ Version 0.3 – Application Flow
+Evaluate a Python backend (including Flask), REST API design and database options in alignment with coursework. Define data ownership, retention, authentication if required, access control, validation, export/delete, backups and protection in transit and at rest. Implement only after the relevant design decisions. Develop medication reminders and additional care history with non-prescriptive language; reminders do not provide medical advice.
 
-- Repeating menu using a `while` loop
-- Improved application flow
-- Version tracking
-- Continued project documentation
+Exit criteria: tested storage and API contracts, appropriate privacy controls for the data being collected, safe failure handling, and a documented development/demo environment. Real sensitive data remains out of public repositories and test fixtures.
 
----
+## M4 — Trusted human connection (planned)
 
-## ✅ Version 0.4 – Wellness Expansion
+Build an opt-in support circle, user-approved text templates, device-based text initiation where supported, optional location sharing and practice mode. Consider consensually prerecorded familiar-voice audio. Keep external crisis resources accessible without relying on a support contact. Clearly distinguish text initiation from sending, delivery or acknowledgment. Evaluate automated SMS only after consent, reliability, cost and platform constraints are understood.
 
-- Water intake tracker
-- Hydration goal tracking
-- Progress feedback
-- Improved wellness experience
+Exit criteria: explicit consent and cancellation, optional location, no misleading status claims, tested no-contact/no-network/no-response scenarios and privacy review.
 
----
+## M5 — Mobile experience and operational readiness (planned)
 
-## ✅ Version 0.5 – Memory (Milestone 1)
+Evaluate native/mobile architecture, notifications, offline support tools and an accessible support widget. Assess operating costs, maintenance responsibilities and funding options. No automatic dispatch or emergency response promises. Essential care and support remain free by design; do not fund them through distress-time payment prompts or wellness data sales.
 
-- Journal Entry
-- Save journal to JSON
-- Load saved journal
-- View saved journal
-- First implementation of persistent data
+Exit criteria: tested device capabilities and failure states, feasible operational plan, security/privacy/accessibility review and accurate limitations communicated to users.
 
----
+## M6 — Public release evaluation (planned; no launch date)
 
-# 🔄 Version 0.5 – Planned Enhancements
+Before any public release: obtain appropriate name clearance, content and safety review, privacy/legal and security review, accessibility testing, reliability checks, operational funding and a carefully scoped beta plan. Public release depends on readiness, not completion of coursework or a calendar deadline.
 
-The core memory system is complete. Future improvements include:
+## Deferred / outside current scope
 
-- Better input validation
-- Error handling (`try` / `except`)
-- Save multiple journal entries
-- Store mood history
-- Store water history
-- Store habit history
-- Welcome back screen
-- Daily wellness summary
+In-app live messaging and voice calls, staffed crisis services and AI emotional-support chat are not active development commitments. Other wellness ecosystem products are separate projects. Automated SMS and native widgets require their own feasibility decisions; they are not promised capabilities.
 
----
+## Working practices
 
-# 🧩 Version 1.0 – Object-Oriented Redesign
-
-After completing Object-Oriented Programming, GlowTrack will be redesigned using classes while preserving all existing functionality.
-
-### Potential Classes
-
-- User
-- MoodEntry
-- HabitTracker
-- WaterTracker
-- JournalEntry
-- AffirmationManager
-
-Goals include:
-
-- Improved organization
-- Better code reuse
-- Easier feature expansion
-- Stronger software architecture
-
----
-
-# 🌐 Version 2.0 – Desktop / Web Experience
-
-Planned improvements include:
-
-- Modern graphical interface
-- Improved navigation
-- Wellness dashboard
-- Charts and statistics
-- Better user experience
-- Expanded data visualization
-
----
-
-# 🌿 Wellness Ecosystem Vision
-
-GlowTrack is being designed as the foundation of a larger emotional wellness software ecosystem.
-
-During development, **"SoulSpace"** is used as an internal working title for this ecosystem. A final public brand name will be selected before launch after appropriate branding and trademark research.
-
-Potential companion applications include:
-
-- 🌸 GlowTrack — Daily wellness companion
-- 🌙 LunaCycle — Private menstrual health tracker
-- 🤍 MamaSpace — Pregnancy and motherhood companion
-- 🌿 CalmSpace — Mindfulness and stress relief
-- 📖 JournalSpace — Guided journaling and reflection
-
----
-
-# 🎓 Learning Roadmap
-
-GlowTrack grows alongside my Computer Science degree.
-
-Each completed course introduces new concepts that are incorporated into future releases.
-
-### Programming Skills Applied
-
-- ✅ Python Fundamentals
-- ✅ Functions
-- ✅ Loops
-- ✅ Dictionaries
-- ✅ JSON File Storage
-
-### Upcoming Skills
-
-- Object-Oriented Programming
-- JavaScript & TypeScript
-- Web Development
-- REST APIs
-- SQL Databases
-- Authentication
-- Frontend Development
-- AI Integration
-
----
-
-# 💙 Project Philosophy
-
-GlowTrack is more than a programming exercise.
-
-Each version is intentionally designed to introduce one or two new programming concepts while steadily evolving into a polished wellness application.
-
-The goal is to document both the growth of the software and my growth as a software developer.
+For each milestone: define requirements and acceptance criteria, build a small increment, test, document actual results and limitations, then commit. Update the README only as implementation becomes verified. Preserve the distinction between implemented, experimental, planned and deferred work. Technical choices, milestone order and scope may change as evidence warrants; record significant changes in the [decision log](docs/DECISION_LOG.md).

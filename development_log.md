@@ -1,4 +1,6 @@
-# GlowTrack Development Log
+# GlowTrack → Embralen Development Log
+
+Original GlowTrack entries are retained below with heading formatting normalized. Later entries are labeled by date; earlier plans remain historical, not completed work.
 
 ## May 30, 2026
 
@@ -44,8 +46,6 @@
 - Refactoring improves readability without changing functionality
 - Clean code is easier to maintain and expand
 
-# GlowTrack Development Log
-
 ## Version 0.3
 
 ### Feature Added
@@ -70,9 +70,7 @@ Previously, GlowTrack closed after completing a single task. The new menu system
 - Add a journaling feature.
 - Begin saving user data to JSON files.
 
-## July 12, 2026
-
-## Version 0.4 – Water Tracker
+## July 12, 2026 — Version 0.4 – Water Tracker
 
 ### Feature Added
 - Added a daily water intake tracker.
@@ -101,24 +99,69 @@ Previously, GlowTrack closed after completing a single task. The new menu system
 - Add better input validation.
 - Save wellness data using JSON.
 
-## July 30, 2026
+## July 30, 2026 — Version 0.5 – Memory (Milestone 1)
 
-## Version 0.5 – Memory (Milestone 1)
-
-## Feature Added
+### Feature Added
 - Journal Entry feature
 - JSON integration
 - Ability to save journal entries
 - Ability to load saved journal entries
 
-## Learned
+### Learned
 - Importing Python's JSON module
 - Creating dictionaries for structured data
 - Writing JSON files with json.dump()
 - Reading JSON files with json.load()
 - Difference between read ("r") and write ("w") file modes
 
-## Next Goals
+### Next Goals
 - Handle missing save files gracefully
 - Save multiple journal entries
 - Expand JSON to store moods, water intake, and habits
+
+---
+
+## December 1, 2026 — Retrospective: initial web experiment and expanded product vision
+
+### Earlier work reviewed
+- Created an initial HTML page with a heading, introductory text and four mood buttons. The CSS and application JavaScript files were still empty; no wellness interaction was connected.
+- Created a small Node.js greeting exercise to explore the development environment, not a backend service.
+- Expanded the product vision beyond daily self-care toward a complete mental wellness companion with accessible support tools. Embralen is the provisional successor name; legal clearance is pending.
+
+### Product direction
+- Keep essential care and support accessible without a paywall.
+- Prioritize practical self-care, grounding, trusted-contact texts and external crisis resources. Defer live in-app chat, voice and staffed services.
+- Preserve GlowTrack's development history. The new application is still in discovery.
+
+## December 1, 2026 — Application audit and privacy remediation
+
+### Work completed
+- Reviewed the Python source, static web experiment, original documentation, Git history and tracked files.
+- Identified that the generated journal file was committed in v0.5. Inspected the historical entry and confirmed the known committed content was harmless development test data.
+- Created `.gitignore`, removed the journal from the Git index without deleting its local copy, verified the ignore rule and pushed commit `609d3f9`.
+- Preserved the initial web experiment in a separate commit, `6ea23de`.
+
+### Verification and lessons
+- `git rm --cached` separates Git tracking from the local file. An ignore rule alone does not untrack existing files or remove past commits.
+- Verified the journal remained locally available and excluded from the tracked file list.
+- Local plain-text storage and external synchronization remain risks; use fictional data in the legacy prototype.
+- Selective staging helps keep unrelated changes and generated private data out of commits.
+
+## December 1, 2026 — Reproducible characterization checks
+
+### Work completed
+- Ran the supplied Python standard-library characterization harness against the local console application using temporary directories and fictional data.
+- The local run matched the isolated audit: 17 confirmed scenarios, including 7 functional passes and 10 reproduced limitations, with 0 unconfirmed observations.
+- Recorded the audit, harness and both result files in commit `b1b5e2c`, pushed to GitHub and confirmed a clean working tree.
+
+### Engineering lessons
+- Characterization checks document how existing software behaves before redesign. A reproduced bug is evidence, not a production acceptance-test pass.
+- The audit exposed missing error handling, weak input validation, overwriting journal entries and resetting hydration totals.
+- Commit history and reproducible output provide stronger portfolio evidence than a list of intended features.
+
+### Next goals (planned)
+- Modernize active project documentation and preserve the original roadmap.
+- Establish the legacy folder structure, then finalize requirements, user journeys, safety/privacy constraints and architecture for Embralen.
+- Build, test and document verified functionality in small increments. No new Embralen web implementation has started.
+
+The audit and test harness were prepared with AI assistance; the developer executed local checks and committed the verified work.

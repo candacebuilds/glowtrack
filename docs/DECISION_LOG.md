@@ -21,8 +21,8 @@ Use this log to distinguish implemented decisions, accepted product directions a
 
 ## ADR-002 — Preserve the project history and legacy prototypes
 
-**Status:** Accepted direction; web preservation implemented; physical relocation pending — December 1, 2026  
-**Evidence:** `6ea23de`, `b1b5e2c`
+**Status:** Legacy relocation staged and tested; final privacy verification and commit pending — December 1, 2026  
+**Evidence:** `6ea23de`, `b1b5e2c`, `bddb829`; [post-relocation results](testing/relocation-results-local.txt)
 
 **Context:** GlowTrack evolved from a Python learning prototype into a planned successor with a broader purpose. The static web experiment was initially untracked.
 
@@ -30,7 +30,7 @@ Use this log to distinguish implemented decisions, accepted product directions a
 
 **Alternatives:** Start a new unrelated repository (loses continuous history); overhaul the old console implementation first (adds work not necessary for the proposed successor).
 
-**Consequences:** The legacy prototype remains demonstrable with its documented limitations. Proposed moves into a legacy folder require approval, updated paths and rerunning the characterization checks. No repository or folder rename is performed by this documentation milestone.
+**Consequences:** The legacy prototype remains demonstrable with its documented limitations. The console and static web sources now reside under `legacy/python-console/` and `legacy/web-prototype/`. Git reported five 100% similarity renames, and the local characterization rerun matched all 17 baseline observations. Active paths are updated; historical audit paths remain unchanged. The repository name and root folder name remain unchanged. Final privacy verification and the relocation commit are pending.
 
 ## ADR-003 — Establish reproducible baseline checks
 
@@ -73,6 +73,6 @@ Use this log to distinguish implemented decisions, accepted product directions a
 
 **Context:** The developer is studying frontend and backend technologies. React and a Python backend, including Flask, are candidate choices. Data sensitivity and mobile support affect the architecture.
 
-**Proposal:** Evaluate a separate frontend/backend structure and a legacy archive within the existing repository. Finalize requirements, privacy boundaries, persistence and deployment tradeoffs before selecting frameworks or scaffolding the new application.
+**Proposal:** The legacy archive has been established locally. Evaluate a separate frontend/backend structure within the existing repository. Finalize requirements, privacy boundaries, persistence and deployment tradeoffs before selecting frameworks or scaffolding the new application.
 
 **Consequences:** No React, Flask, REST API, database, authentication or native mobile implementation is claimed. The proposed milestone order and directory layout may change after discovery.

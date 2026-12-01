@@ -21,7 +21,7 @@ The goal is to make self-care and reaching out for support easier through compas
 | Journal | Saves the latest entry to local JSON and retrieves it in subsequent sessions. |
 | Navigation | Repeating console menu with invalid-option feedback and an exit option. |
 
-The experimental `web-app/` contains a static HTML mood check-in interface, empty CSS and application JavaScript files, and a Node.js greeting exercise. It has no implemented mood-button behavior, backend or connection to the Python prototype.
+The experimental `legacy/web-prototype/` contains a static HTML mood check-in interface, empty CSS and application JavaScript files, and a Node.js greeting exercise. It has no implemented mood-button behavior, backend or connection to the Python prototype.
 
 ## Run the legacy prototype
 
@@ -30,10 +30,10 @@ Requirements: Python 3 installed; no third-party Python dependencies. Git is opt
 ```powershell
 git clone https://github.com/candacebuilds/glowtrack.git
 cd glowtrack
-python ./self_care_tracker
+python ./legacy/python-console/self_care_tracker.py
 ```
 
-If you already have the repository, run the last command from its root. Select a numbered menu option. To try journal retrieval, first save a fictional entry using option 5. To preview the static web experiment, open `web-app/index.html` in a browser. The optional environment exercise runs with `node web-app/hello-node.js` if Node.js is installed.
+If you already have the repository, run the last command from its root. Select a numbered menu option. To try journal retrieval, first save a fictional entry using option 5. To preview the static web experiment, open `legacy/web-prototype/index.html` in a browser. The optional environment exercise runs with `node legacy/web-prototype/hello-node.js` if Node.js is installed.
 
 **Use fictional data only.** This prototype is not intended for real wellness records. Journal data is plain-text JSON in the current working directory, and saving an entry replaces the previous entry. The default hydration goal is a programming example, not medical advice.
 
@@ -42,10 +42,12 @@ If you already have the repository, run the last command from its root. Select a
 From the repository root:
 
 ```powershell
-python tests/legacy/verify_glowtrack.py ./self_care_tracker
+python tests/legacy/verify_glowtrack.py ./legacy/python-console/self_care_tracker.py
 ```
 
 The script uses temporary working directories and fictional inputs. Both the isolated audit and the developer's local Windows run confirmed 17 characterization scenarios: **7 functional passes, 10 reproduced limitations, 0 unconfirmed observations**. Reproduced limitations are not acceptance-test passes or evidence of production readiness.
+
+After relocating the five legacy files, Git reported 100% content similarity for each rename and the developer reran all 17 checks with identical results. See the [post-relocation results](docs/testing/relocation-results-local.txt). The audit records the original paths as a historical snapshot.
 
 Known limitations include missing or invalid journal data causing errors, single-entry overwrite, empty journal acceptance, nonnumeric or negative hydration input, hydration state resetting between calls, limited input validation and no persistent mood, habit or hydration history. See the [project audit](docs/PROJECT_AUDIT.md) for the full register and [local test results](docs/testing/baseline-results-local.txt) for the recorded observations.
 
@@ -71,7 +73,7 @@ React, Flask, REST APIs, SQL and authentication are not implemented in the curre
 | v0.3 | Repeating menu and application flow |
 | v0.4 | Hydration calculations and progress feedback |
 | v0.5 | Latest-entry JSON saving and retrieval |
-| December 1, 2026 | Privacy remediation (`609d3f9`), web prototype preservation (`6ea23de`), audit and reproducible tests (`b1b5e2c`) |
+| December 1, 2026 | Privacy remediation (`609d3f9`), web prototype preservation (`6ea23de`), audit and reproducible tests (`b1b5e2c`), documentation modernization (`bddb829`), and verified legacy relocation |
 
 ## Planned successor — Embralen
 

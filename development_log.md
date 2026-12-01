@@ -165,3 +165,18 @@ Previously, GlowTrack closed after completing a single task. The new menu system
 - Build, test and document verified functionality in small increments. No new Embralen web implementation has started.
 
 The audit and test harness were prepared with AI assistance; the developer executed local checks and committed the verified work.
+
+
+## December 1, 2026 — Documentation modernization and legacy relocation
+
+### Work completed
+- Modernized the active README and roadmap, retained the original GlowTrack roadmap, and established a decision log in commit `bddb829`. The commit was pushed and the working tree was confirmed clean before relocation.
+- Used `git mv` to move the console source to `legacy/python-console/self_care_tracker.py` and the four original web files to `legacy/web-prototype/`. Git reported 100% similarity for all five staged renames.
+- Reran the characterization harness against the relocated Python source: 7 functional passes, 10 reproduced limitations and 0 unconfirmed observations, matching the baseline.
+- Updated the active documentation paths and preserved the original audit as a historical snapshot.
+
+### Verification and lessons
+- `git mv` stages file moves; rename detection records the relationship between old and new paths.
+- Characterization checks help detect changes in observed behavior after restructuring, but do not prove the absence of every regression.
+- The legacy journal path depends on the current working directory. Continue using fictional data and launch from the repository root.
+- Final post-move journal verification and the transition commit are pending. No new Embralen features were implemented in this step.

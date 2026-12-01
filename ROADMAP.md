@@ -17,9 +17,10 @@ See [PROJECT_AUDIT.md](docs/PROJECT_AUDIT.md) for the baseline, limitations and 
 
 ## M0 — Transition and discovery (in progress)
 
-- [ ] Modernize active documentation while preserving historical records.
-- [ ] Approve and implement the legacy folder transition without rewriting Git history.
-- [ ] Confirm legacy run and test instructions after any file moves; rerun checks.
+- [x] Modernize active documentation while preserving historical records (`bddb829`).
+- [x] Relocate the legacy source files without rewriting Git history; all five renames reported 100% similarity.
+- [x] Update legacy run and test instructions; rerun characterization checks after relocation (17 confirmed observations).
+- [ ] Verify journal ignore rules after relocation and commit the transition.
 - [ ] Finalize the product charter, requirements, user stories and acceptance criteria.
 - [ ] Establish privacy, safety and accessibility requirements; map support and failure journeys.
 - [ ] Create wireframes and design system; validate accessible interaction patterns.
